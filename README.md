@@ -1,0 +1,1 @@
+# equil-weight-sandp500-screener
